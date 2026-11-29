@@ -4,7 +4,7 @@ Operational Technology (OT) server security baseline aligned with the Purdue Mod
 
 ##  🛡 Windows Server Hardening Baseline
 
-## 📖 Overview
+##  Overview
 
 This project provides a structured security baseline for hardening Windows Server environments using:
 
@@ -56,7 +56,7 @@ Level 3/2 (OT Servers): Restricted workload access with controlled administrativ
 
 Administrative access is enforced through a dedicated jump host. No direct RDP from enterprise systems into OT workloads is permitted.
 
-✅ Suitable For
+ Suitable For
 - Enterprise IT environments
 - Industrial / OT networks aligned with ISA/IEC 62443
 - Security lab environments for validation and testing
@@ -90,7 +90,7 @@ Administrative access is enforced through a dedicated jump host. No direct RDP f
 - Attack Surface Reduction rules enforced
 - Forced restart prevention on production OT systems
 
-🔥 Firewall Controls
+ Firewall Controls
 - Default deny inbound policy
 - Management ports restricted by source IP (Jump Host only)
 - Policies aligned with segmentation design
